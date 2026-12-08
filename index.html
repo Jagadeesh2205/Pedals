@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#173d31" />
+    <meta name="description" content="Find an electric or everyday cycle for your day. Choose a PEDALS rental and request availability on WhatsApp." />
+    <title>PEDALS — Find your ride</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="config.js" defer></script>
+    <script src="main.js" defer></script>
+  </head>
+  <body>
+    <div class="announcement"><span class="announcement-dot"></span><span><strong>Tirupati pilot</strong> · A simpler way to get around town</span></div>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="PEDALS home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 42 28" fill="none"><circle cx="8" cy="20" r="6"/><circle cx="34" cy="20" r="6"/><path d="m8 20 7-12 8 12H8l6-9h11l9 9M23 20l5-12h5"/></svg>
+        </span>
+        <span>PEDALS<span class="brand-period">.</span></span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="#bikes">The bikes</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#support">Ride support</a>
+        <a class="button button-small button-dark nav-cta" href="#quick-book">Find your ride <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero page-shell" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> A better day starts outside</p>
+          <h1 id="hero-title">Your city.<br /><span>Your kind</span> of ride.</h1>
+          <p class="hero-intro">A quick errand, the daily commute, a slow ride just because. Find a cycle that fits your day, then book it with a real person on WhatsApp.</p>
+          <div class="hero-actions">
+            <a class="button button-coral" href="#bikes">Explore the bikes <span aria-hidden="true">↓</span></a>
+            <a class="text-link" href="#how-it-works">How renting works <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-notes" aria-label="Rental highlights">
+            <span><span class="check-mark">✓</span> Hourly to monthly</span>
+            <span><span class="check-mark">✓</span> Help when you need it</span>
+          </div>
+        </div>
+
+        <div class="hero-art-wrap">
+          <div class="hero-sticker sticker-top"><span class="sticker-icon">✳</span><span>Go at<br /><b>your pace</b></span></div>
+          <div class="hero-art" role="img" aria-label="Illustration of a rider on an electric bicycle travelling through a sunny city">
+            <svg class="ride-scene" viewBox="0 0 640 560" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <defs>
+                <linearGradient id="scene-bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d7efdb"/><stop offset="1" stop-color="#f5e8be"/></linearGradient>
+                <linearGradient id="road-bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#245244"/><stop offset="1" stop-color="#173d31"/></linearGradient>
+              </defs>
+              <rect width="640" height="560" rx="28" fill="url(#scene-bg)"/>
+              <circle class="scene-sun" cx="497" cy="118" r="56" fill="#ffbd5c"/>
+              <g class="scene-clouds" fill="#fffdf1" opacity=".76"><path d="M91 112c0-13 11-24 24-24 5-19 33-22 42-4 17-5 32 9 30 25 11 4 15 19 7 28H99c-12-3-15-16-8-25Z"/><path d="M397 202c0-9 8-17 17-17 4-13 22-15 29-3 12-4 23 6 22 17 8 3 11 13 5 19h-64c-8-2-11-11-6-16Z"/></g>
+              <g class="scene-city" fill="#93c0a7"><path d="M0 356h55v-82h37v50h34V246h46v110h36v-74h31v74h35v-46h46v46h34v-94h53v94h43v-62h42v62h44v-87h44v149H0Z"/><path d="M26 294h11v12H26zm0 22h11v12H26zm76 19h12v12h-12zm27-75h12v13h-12zm40 14h13v13h-13zm100 28h13v12h-13zm71 31h12v12h-12zm102-84h12v13h-12zm87 27h12v12h-12z" fill="#d7efdb"/></g>
+              <path d="M0 386c117-26 209-17 298 4 108 26 225 19 342-16v186H0Z" fill="url(#road-bg)"/>
+              <path class="road-line" d="M-12 495c107-29 167-25 251-6 93 21 163 25 267 4 61-12 101-25 152-39" fill="none" stroke="#f7cf77" stroke-width="6" stroke-linecap="round" stroke-dasharray="28 24"/>
+              <path d="M0 382c116-25 217-16 300 4 118 28 224 18 340-17" fill="none" stroke="#d9e7d0" stroke-width="6" opacity=".85"/>
+              <g class="bike-shadow" opacity=".2"><ellipse cx="330" cy="459" rx="204" ry="17" fill="#091d18"/></g>
+              <g transform="translate(176 389)"><g class="bike-wheel"><circle r="72" fill="#f5e8be" stroke="#173d31" stroke-width="10"/><circle r="63" fill="none" stroke="#78a68d" stroke-width="2"/><path d="M-61 0h122M-30.5-52.8l61 105.6m0-105.6-61 105.6M0-62v124" stroke="#78a68d" stroke-width="2"/><circle r="8" fill="#f17858" stroke="#173d31" stroke-width="3"/></g></g>
+              <g transform="translate(486 389)"><g class="bike-wheel"><circle r="72" fill="#f5e8be" stroke="#173d31" stroke-width="10"/><circle r="63" fill="none" stroke="#78a68d" stroke-width="2"/><path d="M-61 0h122M-30.5-52.8l61 105.6m0-105.6-61 105.6M0-62v124" stroke="#78a68d" stroke-width="2"/><circle r="8" fill="#f17858" stroke="#173d31" stroke-width="3"/></g></g>
+              <g class="bike-frame" fill="none" stroke="#173d31" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"><path d="m176 389 122 0 79-117 109 117M298 389l-29-119-93 119m93-119h108l26-47"/><path d="m391 253 52 1m-161 16-38 0" stroke-width="10"/></g>
+              <rect x="308" y="337" width="67" height="18" rx="9" fill="#f17858" transform="rotate(-17 308 337)"/>
+              <rect x="307" y="343" width="40" height="8" rx="4" fill="#ffc45b" transform="rotate(-17 307 343)"/>
+              <g class="rider-bob" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m301 273 49-66 47 18" fill="none" stroke="#f17858" stroke-width="29"/>
+                <path d="m348 212 40 35 29 0" fill="none" stroke="#c8794e" stroke-width="13"/>
+                <path d="m302 277 33 52-36 46" fill="none" stroke="#173d31" stroke-width="18"/>
+                <path d="m304 275-45 47 37 68" fill="none" stroke="#f17858" stroke-width="16"/>
+                <path d="m295 374 13 11-20 6m49-25 13 2-9 11" fill="none" stroke="#173d31" stroke-width="11"/>
+                <circle cx="405" cy="187" r="22" fill="#c8794e"/>
+                <path d="M384 181c3-19 33-26 44-9l-2 11c-8-9-25-8-42-2Z" fill="#173d31" stroke="none"/>
+                <path d="m393 245 15 7" stroke="#173d31" stroke-width="8"/>
+              </g>
+              <g fill="#f17858"><circle cx="541" cy="357" r="5"/><circle cx="120" cy="221" r="5"/><circle cx="576" cy="282" r="7"/></g>
+              <path d="M78 462c20-11 34-11 52 0m408 41c20-11 34-11 52 0" stroke="#d4e4d7" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+            </svg>
+            <div class="art-caption"><span class="caption-spark">✳</span><span><b>Everyday rides,</b><br />with a little more freedom.</span></div>
+          </div>
+          <div class="hero-sticker sticker-bottom"><span class="sticker-sun">☼</span><span>Take the<br /><b>scenic route</b></span></div>
+        </div>
+      </section>
+
+      <section class="quick-book page-shell" id="quick-book" aria-labelledby="quick-book-title">
+        <div class="quick-book-heading"><span class="quick-book-icon" aria-hidden="true">↗</span><div><p class="eyebrow">Make a little plan</p><h2 id="quick-book-title">Where are you riding?</h2></div></div>
+        <form id="quick-search-form" class="quick-search-form">
+          <label class="field"><span>City</span><select id="search-city" name="city"><option value="Tirupati">Tirupati</option></select></label>
+          <label class="field"><span>I'm looking for</span><select id="search-category" name="category"><option value="all">Any kind of cycle</option><option value="electric">Electric</option><option value="geared">Geared</option><option value="single-speed">Single speed</option><option value="comfort">Easy step-through</option></select></label>
+          <label class="field"><span>Start date</span><input id="search-date" name="date" type="date" required /></label>
+          <label class="field"><span>How long?</span><select id="search-period" name="period"><option value="hour">By the hour</option><option value="day" selected>For a day</option><option value="week">For a week</option><option value="month">For a month</option></select></label>
+          <button class="button button-dark search-submit" type="submit">See the bikes <span aria-hidden="true">→</span></button>
+        </form>
+        <p class="quick-book-footnote"><span class="footnote-spark">✳</span> We'll confirm the date and pickup details with you on WhatsApp.</p>
+      </section>
+
+      <section class="fleet-section section-space page-shell" id="bikes" aria-labelledby="fleet-title">
+        <div class="section-heading section-heading-split">
+          <div><p class="eyebrow">Meet the fleet</p><h2 id="fleet-title">Find your <span>feel-good</span> fit.</h2></div>
+          <p>From a steady city cycle to an electric assist, pick a ride that feels right for you. Our team will confirm which models are ready for your dates.</p>
+        </div>
+        <div class="filter-row" role="group" aria-label="Filter bicycles">
+          <button class="filter-chip is-active" type="button" data-category="all" aria-pressed="true">All bikes <span>04</span></button>
+          <button class="filter-chip" type="button" data-category="electric" aria-pressed="false">Electric</button>
+          <button class="filter-chip" type="button" data-category="geared" aria-pressed="false">Geared</button>
+          <button class="filter-chip" type="button" data-category="single-speed" aria-pressed="false">Single speed</button>
+          <button class="filter-chip" type="button" data-category="comfort" aria-pressed="false">Step-through</button>
+          <span class="rate-note">Indicative pilot rates · confirmed before booking</span>
+        </div>
+        <div class="bike-grid" id="bike-grid" aria-live="polite"></div>
+        <p class="empty-state" id="empty-state" hidden>No bikes in that category yet. Try another filter or ask us on WhatsApp.</p>
+      </section>
+
+      <section class="how-section section-space" id="how-it-works" aria-labelledby="how-title">
+        <div class="page-shell">
+          <div class="section-heading how-heading"><p class="eyebrow">No complicated steps</p><h2 id="how-title">A good ride is <span>close by.</span></h2><p>Tell us what you need. We'll help with the rest.</p></div>
+          <div class="steps-grid">
+            <article class="step-card"><span class="step-number">01</span><div class="step-icon icon-pistachio" aria-hidden="true">⌕</div><h3>Pick your cycle</h3><p>Choose your style of bike, rental length, and the day you'd like to start.</p></article>
+            <article class="step-card"><span class="step-number">02</span><div class="step-icon icon-coral" aria-hidden="true">↗</div><h3>Chat with our team</h3><p>Send your request on WhatsApp. We'll check availability and confirm the price.</p></article>
+            <article class="step-card"><span class="step-number">03</span><div class="step-icon icon-butter" aria-hidden="true">✓</div><h3>Get verified</h3><p>We'll explain what ID documents are needed and help you finish registration.</p></article>
+            <article class="step-card"><span class="step-number">04</span><div class="step-icon icon-lilac" aria-hidden="true">⌁</div><h3>Pick up & ride</h3><p>Collect your cycle at the agreed spot, then enjoy your own pace around town.</p></article>
+          </div>
+          <p class="steps-footnote"><span aria-hidden="true">✳</span> Availability, pickup location, and any deposit are confirmed by the PEDALS team before a rental is final.</p>
+        </div>
+      </section>
+
+      <section class="support-section section-space page-shell" id="support" aria-labelledby="support-title">
+        <div class="support-art" aria-hidden="true"><div class="support-sun"></div><div class="support-orbit orbit-one"></div><div class="support-orbit orbit-two"></div><div class="support-tool tool-wrench">⌁</div><div class="support-tool tool-spark">✳</div><div class="support-card-tag">A little help goes a long way <span>↗</span></div></div>
+        <div class="support-copy"><p class="eyebrow">More than a rental</p><h2 id="support-title">Keep the good rides <span>going.</span></h2><p>Flat tyre or a tune-up due? Ask us about spare parts and repair help. Doorstep pickup and drop-off can be arranged in supported areas.</p><a class="button button-outline" href="#faq">See ride support details <span aria-hidden="true">↗</span></a><p class="support-note">Service area and pickup availability are confirmed with our team.</p></div>
+      </section>
+
+      <section class="faq-section section-space page-shell" id="faq" aria-labelledby="faq-title">
+        <div class="faq-title"><p class="eyebrow">Good to know</p><h2 id="faq-title">A few quick answers.</h2><p>Still curious? We'll help you figure it out.</p><a class="text-link" href="#quick-book">Start a WhatsApp request <span aria-hidden="true">↗</span></a></div>
+        <div class="faq-list">
+          <details><summary>What kinds of cycles can I rent?<span class="faq-plus" aria-hidden="true">+</span></summary><p>We're starting with electric, geared, single-speed, and easy step-through options. The fleet can vary by city and date.</p></details>
+          <details><summary>How do I know if a bike is available?<span class="faq-plus" aria-hidden="true">+</span></summary><p>Send us your preferred bike and dates on WhatsApp. A team member will confirm availability, pricing, and the pickup point before your rental is booked.</p></details>
+          <details><summary>What documents do I need to register?<span class="faq-plus" aria-hidden="true">+</span></summary><p>Our team will explain the documents needed for verification after you contact us. This page doesn't collect or store document images.</p></details>
+          <details><summary>Can I get help if my cycle needs a repair?<span class="faq-plus" aria-hidden="true">+</span></summary><p>Ask our team about spare parts and repair support. Doorstep pickup and drop-off depend on your area and will be confirmed with you.</p></details>
+        </div>
+      </section>
+
+      <section class="closing-cta" aria-labelledby="closing-title"><div class="cta-squiggle" aria-hidden="true">〰</div><div class="page-shell closing-inner"><div><p class="eyebrow">Your next ride is waiting</p><h2 id="closing-title">Make a little room<br />for <span>the good stuff.</span></h2></div><a class="button button-light" href="#bikes">Find your cycle <span aria-hidden="true">↗</span></a><div class="cta-decoration" aria-hidden="true"><span>✳</span><span>·</span><span>✳</span></div></div></section>
+    </main>
+
+    <footer class="site-footer"><div class="page-shell footer-main"><a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 42 28" fill="none"><circle cx="8" cy="20" r="6"/><circle cx="34" cy="20" r="6"/><path d="m8 20 7-12 8 12H8l6-9h11l9 9M23 20l5-12h5"/></svg></span><span>PEDALS<span class="brand-period">.</span></span></a><p>Good rides make good days.<br /><span>Starting in Tirupati, one pedal at a time.</span></p><nav aria-label="Footer navigation"><a href="#bikes">The bikes</a><a href="#how-it-works">How it works</a><a href="#support">Ride support</a><a href="#faq">FAQs</a></nav></div><div class="page-shell footer-bottom"><span>© <span id="current-year"></span> PEDALS</span><span>Indicative pilot pricing · Final details confirmed on WhatsApp</span><a href="#top">Back to the top ↑</a></div></footer>
+
+    <dialog class="booking-dialog" id="booking-dialog" aria-labelledby="booking-title">
+      <form class="booking-form" id="booking-form">
+        <button class="dialog-close" type="button" id="close-booking" aria-label="Close booking form">×</button>
+        <p class="eyebrow">Let's get you moving</p>
+        <h2 id="booking-title">Request this ride.</h2>
+        <p class="dialog-intro">Share a few details and we'll open WhatsApp with your request ready to send.</p>
+        <input id="booking-bike-id" name="bikeId" type="hidden" />
+        <div class="selected-bike" id="selected-bike-label"></div>
+        <div class="form-grid">
+          <label class="field field-full"><span>Your name</span><input id="booking-name" name="name" autocomplete="name" placeholder="Name as you'd like us to call you" required /></label>
+          <label class="field"><span>Email</span><input id="booking-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required /></label>
+          <label class="field"><span>Phone number</span><input id="booking-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="Your WhatsApp number" required /></label>
+          <label class="field"><span>Start date</span><input id="booking-date" name="date" type="date" required /></label>
+          <label class="field"><span>Rental length</span><select id="booking-period" name="period"><option value="hour">By the hour</option><option value="day">For a day</option><option value="week">For a week</option><option value="month">For a month</option></select></label>
+        </div>
+        <p class="document-note"><span aria-hidden="true">ⓘ</span> No documents are uploaded here. Our team will explain verification and how to share any required ID in WhatsApp.</p>
+        <p class="form-feedback" id="form-feedback" aria-live="polite" hidden></p>
+        <textarea id="request-copy" class="request-copy" aria-label="Your WhatsApp request message" readonly hidden></textarea>
+        <div class="dialog-actions"><button class="button button-dark" type="submit">Continue to WhatsApp <span aria-hidden="true">↗</span></button><button class="button button-muted" id="copy-request" type="button" hidden>Copy request</button></div>
+        <p class="dialog-privacy">Your details are used to prepare this message in your browser. Nothing is sent until you choose to send it in WhatsApp.</p>
+      </form>
+    </dialog>
+  </body>
+</html>
